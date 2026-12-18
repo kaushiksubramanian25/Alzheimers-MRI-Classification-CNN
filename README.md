@@ -1,4 +1,4 @@
-# Classifying Alzheimer's Disease State from MRI Scans using a CNN
+# Alzheimer's MRI Classification using a Convolutional Neural Network
 
 ## Project Overview
 This project explores the use of a convolutional neural network (CNN) to classify brain MRI images into four Alzheimer's disease stages. 

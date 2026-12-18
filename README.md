@@ -1,6 +1,6 @@
 # Alzheimer's MRI Classification using a Convolutional Neural Network
 
-## Project Overview
+## Overview
 This project explores the use of a convolutional neural network (CNN) to classify brain MRI images into four Alzheimer's disease stages. 
 - No Dementia
 - Very Mild Dementia
@@ -17,6 +17,17 @@ The dataset contains labeled MRI images divided into four Alzheimer's disease ca
 
 Dataset Source: https://www.kaggle.com/datasets/tourist55/alzheimers-dataset-4-class-of-images
 
+## Technologies used
+- Python
+- PyTorch
+- Torchvision
+- NumPy
+- Pandas
+- Matplotlib
 
+Install the required packages with:
+```bash
+pip install -r requirements.txt
+```
 
 
